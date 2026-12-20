@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portefólio pessoal de Pedro Quime — tecnologia, desenvolvimento web e informática.">
+  <title>Pedro Quime | Portefólio</title>
+
+  <!-- Bootstrap 5: grelha, componentes e responsividade -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Ícones Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navegação -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">PQ<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre mim</a></li>
+          <li class="nav-item"><a class="nav-link" href="#competencias">Competências</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="#projetos">Projectos</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="#contactos">Contactos</a></li>
+          <li class="nav-item"><a class="btn btn-outline-accent btn-sm ms-lg-2" href="#contactos">Vamos conversar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero / apresentação principal -->
+    <section id="inicio" class="hero-section section-space">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="availability"><span class="status-dot"></span> Disponível para oportunidades</div>
+            <p class="eyebrow mt-4">OLÁ, EU SOU</p>
+            <h1 class="hero-title">Pedro <span>Quime</span><br></h1>
+            <p class="hero-description">
+              Técnico de informática e estudante de Engenharia Informática,
+              interessado em desenvolvimento web, redes e segurança informática.
+            </p>
+            <!-- <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-accent btn-lg" href="#projetos">Ver os meus projectos <i class="bi bi-arrow-up-right ms-2"></i></a>
+              <a class="btn btn-outline-light btn-lg" href="#contactos">Entrar em contacto</a>
+            </div> -->
+            <div class="social-links mt-5">
+              <!-- Substituir # pelos endereços reais dos teus perfis -->
+              <!-- <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a> -->
+              <a href="mailto:pedroquime4@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="profile-card">
+              <div class="profile-glow"></div>
+              <div class="profile-placeholder">
+                <img src="./assets/img/Pedro.png" alt="Retrato de Pedro Quime">
+              </div>
+              <div class="profile-caption">
+                <span class="caption-label">Foto ACTUAL</span>
+                <strong>Desenvolvimento & Tecnologia</strong>
+                <span class="caption-location"><i class="bi bi-geo-alt me-1"></i>Luanda, Angola</span>
+              </div>
+              <div class="floating-tag"><i class="bi bi-code-slash"></i> Web Development</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div>
+    </section>
+
+    <!-- Sobre mim -->
+    <section id="sobre" class="section-space">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 / SOBRE MIM</p>
+          <h2>Conhece o meu <span>percurso.</span></h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <p class="section-lead">
+              Sou um profissional da área de informática, motivado pela aprendizagem contínua
+              e pela criação de soluções tecnológicas úteis.
+            </p>
+            <p class="muted-copy">
+              Actualmente, estudo Engenharia Informática e procuro desenvolver competências
+              práticas em programação, suporte técnico, bases de dados, redes e cibersegurança.
+              Este portefólio reúne o meu percurso, conhecimentos e trabalhos.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <div class="info-panel">
+              <div class="info-row"><span>Nome</span><strong>Pedro  Manuel Quime</strong></div>
+              <div class="info-row"><span>Área</span><strong>Informática / Tecnologia</strong></div>
+              <div class="info-row"><span>Localização</span><strong>Luanda, Angola</strong></div>
+              <div class="info-row"><span>Interesses</span><strong>Web · Redes · Segurança</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências -->
+    <section id="competencias" class="section-space section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / COMPETÊNCIAS</p>
+          <h2>Ferramentas que estou a <span>desenvolver.</span></h2>
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3">
+            <article class="skill-card"><i class="bi bi-code-slash"></i><h3>Desenvolvimento Web</h3><p>HTML, CSS, JavaScript e Bootstrap.</p></article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="skill-card"><i class="bi bi-database"></i><h3>Bases de Dados</h3><p>Modelação, SQL e MySQL.</p></article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="skill-card"><i class="bi bi-router"></i><h3>Redes</h3><p>Fundamentos de redes e configuração.</p></article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="skill-card"><i class="bi bi-shield-lock"></i><h3>Cibersegurança</h3><p>Fundamentos, laboratórios e boas práticas.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projectos -->
+    <!-- <section id="projetos" class="section-space">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / PROJECTOS</p>
+          <h2>Trabalho que transforma <span>ideias.</span></h2>
+          <p class="muted-copy">Vamos substituir estes exemplos pelos teus projectos reais, com imagens, tecnologias e links.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="project-card">
+              <div class="project-visual visual-one"><i class="bi bi-window-stack"></i></div>
+              <div class="project-content">
+                <span class="project-type">DESENVOLVIMENTO WEB</span>
+                <h3>Plataforma Web</h3>
+                <p>Aplicação web para apresentar informação e facilitar serviços digitais.</p>
+                <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="project-card">
+              <div class="project-visual visual-two"><i class="bi bi-database-check"></i></div>
+              <div class="project-content">
+                <span class="project-type">BASES DE DADOS</span>
+                <h3>Sistema de Gestão</h3>
+                <p>Projecto de estudo para organizar e gerir informação através de uma base de dados.</p>
+                <div class="tech-list"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Formação e experiência -->
+    <section id="percurso" class="section-space section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 / PERCURSO</p>
+          <h2>Formação e <span>experiência.</span></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-point"></span>
+            <div><span class="timeline-date">EM CURSO</span><h3>Engenharia Informática</h3><p>Universidade Gregório Semedo</p></div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point"></span>
+            <div><span class="timeline-date">FORMAÇÕES</span><h3> Redes de computadores</h3><p>MS Tecnologia</p></div>
+            <div><h3>Pentest (Testes de Penetração)</h3>
+          <p>Introdução à avaliação de segurança,
+             identificação de vulnerabilidades e testes
+             de segurança em ambientes autorizados.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point"></span>
+            <div><span class="timeline-date">EXPERIÊNCIA</span><h3>Experiência profissional</h3><p>Vamos acrescentar funções, responsabilidades e resultados confirmados.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contactos -->
+    <section id="contactos" class="section-space">
+      <div class="container">
+        <div class="contact-panel">
+          <p class="eyebrow">05 / CONTACTOS</p>
+          <h2>Vamos criar algo <span>interessante?</span></h2>
+          <p class="muted-copy">Estou aberto a oportunidades profissionais, estágios, colaboração e projectos tecnológicos.</p>
+          <a class="btn btn-accent btn-lg mt-3" href="mailto:pedroquime4@gmail.com">Enviar email <i class="bi bi-send ms-2"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© <span id="current-year"></span> Pedro Quime. Todos os direitos reservados.</span>
+      <span>Desenvolvido com HTML, CSS, JavaScript e Bootstrap.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
